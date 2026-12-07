@@ -35,13 +35,13 @@ Latest tag: `v0.0.13` (the menu Page asks for names and can rename, delete and d
 
 ## Part of FreeSynergy
 
-Wiki is where texts live for the groupware, project-management and democracy suites. FreeSynergy is a family of programs that are free for everyone, forever, and that keep your data yours. The documentation, the manifesto and the overall plan live in [fs-documentation](https://github.com/FreeSynergy/fs-documentation); the reading version is at <https://freesynergy.github.io/fs-documentation/>. Start with the [manifesto](https://freesynergy.github.io/fs-documentation/manifesto/) if you want to know why we do this.
+Wiki is where texts live for the groupware, project-management and democracy suites. FreeSynergy is a family of programs that are free for everyone, forever, and that keep your data yours. The documentation, the manifesto and the overall plan live in [fs-documentation](https://github.com/FreeSynergy-Net/fs-documentation); the reading version is at <https://freesynergy.github.io/fs-documentation/>. Start with the [manifesto](https://freesynergy.github.io/fs-documentation/manifesto/) if you want to know why we do this.
 
 
 ## For developers
 
-- Workspace crates: `fs-texts` (library for text and layers, no storage), `fs-texts-core` (the `Texts` trait and its store-backed implementation), `fs-texts-server` (contract over a Unix socket), `fs-texts-app` (the reader window, on [fs-components](https://github.com/FreeSynergy/fs-components)).
-- The contract is `texts.capnp` in [fs-interfaces](https://github.com/FreeSynergy/fs-interfaces) (draft). Wiki owns it.
+- Workspace crates: `fs-texts` (library for text and layers, no storage), `fs-texts-core` (the `Texts` trait and its store-backed implementation), `fs-texts-server` (contract over a Unix socket), `fs-texts-app` (the reader window, on [fs-components](https://github.com/FreeSynergy-Net/fs-kernel-components)).
+- The contract is `texts.capnp` in [fs-interfaces](https://github.com/FreeSynergy-Net/fs-kernel-interfaces) (draft). Wiki owns it.
 - Build and test: `cargo build --workspace` and `cargo test --workspace`. Try the core: `cargo run -p fs-texts-core --example manifesto`.
 - Design and the full state table: [DESIGN.md](DESIGN.md).
 - Licence: MIT OR Apache-2.0.
