@@ -1,0 +1,5 @@
+# Checklist fs-texts
+
+- [ ] 30.12. This repo is DELETED outright (decision 30.12.: the program of text documents is `fs-writers`, decided 07.12.; no rename to `fs-documents`). Nothing is kept usable, no compatibility work, no new legacy release. The seven crates (`fs-texts-app`, `fs-texts-core`, `fs-texts`, `fs-texts-server`, `fs-texts-client`, `fs-texts-bin`, `fs-texts-testserver`, about 50,000 lines) go with the repo; the deletion is a user script later, bundled by the strategy. Before it: 1. a grep of the checkouts and the registry for live users of the seven crates (a line to the strategy; the names `fs-texts-pack` of the release tool and `fs-text` of the wiki are other crates); 2. what the document module still needs from the old code (the CommonMark layers, the editor pieces) is BUILT in its proper home (the format family, the block `code-editor` of fs-core-component, the module), never moved as it is; 3. the package of this repo, if it was ever published, is marked obsolete in the notes of the program that replaces it (fs-writers).
+
+Prepared with the help of an AI assistant (Claude).
